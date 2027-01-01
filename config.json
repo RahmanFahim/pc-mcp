@@ -1,0 +1,7 @@
+{
+  "mode": "standard",
+  "readRoots": ["~", "D:\\", "E:\\"],
+  "writeRoots": ["~\\Desktop", "~\\Documents", "~\\Downloads", "~\\Pictures", "~\\Music", "~\\Videos", "D:\\", "E:\\"],
+  "extraProtected": [],
+  "disabledTools": []
+}
