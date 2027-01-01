@@ -41,3 +41,7 @@ Needs Node 20 or later. `convert_media` needs ffmpeg. Run `npm install` here onc
 ## Test
 
 `npm test`. It briefly opens Character Map, shows a notification and leaves one small file in the Recycle Bin. It does not exercise `lock_pc`, `power`, `media_key`, successful installs, uninstalls or service changes, or successful `open_path` and `open_url` calls.
+
+## License
+
+[MIT](LICENSE)
